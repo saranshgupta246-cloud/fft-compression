@@ -103,4 +103,4 @@ pip install -r requirements.txt
 ## Notes
 
 - The root app entry point is [app.py](app.py).
-- Compression behavior depends on image content and selected Data to Keep
+
